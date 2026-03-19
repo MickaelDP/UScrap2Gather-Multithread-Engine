@@ -46,10 +46,10 @@ This engine served as the primary data ingestion layer for my research on **Hate
 
 | **Main Scraper Engine** | **Database Configuration** |
 |:---:|:---:|
-| ![Main Scraper](./assets/MainScraper.png) | ![Database Settings](./assets/DB.png) |
+| ![Main Scraper](./Assets/MainScraper.png) | ![Database Settings](./Assets/DB.png) |
 | *Thread management and API monitoring* | *PostgreSQL connection profiles* |
 
 | **Keyword Management** | **System Logs** |
 |:---:|:---:|
-| ![Keywords](./assets/KW.png) | ![Logs](./assets/LOG.png) |
+| ![Keywords](./Assets/KW.png) | ![Logs](./Assets/LOG.png) |
 | *Dynamic search term injection* | *Real-time data ingestion tracking* |
